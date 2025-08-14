@@ -1,0 +1,22 @@
+[
+    {
+        "merged": "C:\\Users\\User\\.gradle\\daemon\\8.9\\com.example.libraryapp-mergeDebugResources-31:\\layout\\item_member.xml",
+        "source": "C:\\Users\\User\\.gradle\\daemon\\8.9\\com.example.libraryapp-main-34:\\layout\\item_member.xml"
+    },
+    {
+        "merged": "com.example.libraryapp-mergeDebugResources-31:/layout/activity_member_list.xml",
+        "source": "com.example.libraryapp-main-34:/layout/activity_member_list.xml"
+    },
+    {
+        "merged": "C:\\Users\\User\\.gradle\\daemon\\8.9\\com.example.libraryapp-mergeDebugResources-31:\\layout\\activity_member_list.xml",
+        "source": "C:\\Users\\User\\.gradle\\daemon\\8.9\\com.example.libraryapp-main-34:\\layout\\activity_member_list.xml"
+    },
+    {
+        "merged": "C:\\Users\\User\\.gradle\\daemon\\8.9\\com.example.libraryapp-mergeDebugResources-31:\\layout\\activity_add_member.xml",
+        "source": "C:\\Users\\User\\.gradle\\daemon\\8.9\\com.example.libraryapp-main-34:\\layout\\activity_add_member.xml"
+    },
+    {
+        "merged": "C:\\Users\\User\\.gradle\\daemon\\8.9\\com.example.libraryapp-mergeDebugResources-31:\\layout\\activity_member_detail.xml",
+        "source": "C:\\Users\\User\\.gradle\\daemon\\8.9\\com.example.libraryapp-main-34:\\layout\\activity_member_detail.xml"
+    }
+]

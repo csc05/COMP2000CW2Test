@@ -1,0 +1,33 @@
+R_DEF: Internal format may change without notice
+local
+id btnAddMember
+id etContact
+id etEmail
+id etEnd
+id etFirst
+id etLast
+id etUsername
+id rvMembers
+id tvContact
+id tvEmail
+id tvEnd
+id tvFirst
+id tvLast
+id tvSubtitle
+id tvTitle
+id tvUsername
+layout activity_add_member
+layout activity_member_detail
+layout activity_member_list
+layout item_member
+string app_name
+string contact
+string email
+string end_date
+string first_name
+string last_name
+string member_details
+string members_title
+string username
+style Theme.LibraryApp
+xml network_security_config
